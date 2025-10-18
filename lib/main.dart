@@ -23,6 +23,23 @@ class Home extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const Text("Welcome To Dev Space 🫡");
+    return Container(
+      color: Colors.amber,
+      // width: 20,
+      // height: 40,
+      padding: EdgeInsets.all(20),
+      margin: EdgeInsets.fromLTRB(10, 40, 0, 0),
+      child: const Text(
+        "Welcome To Dev Space 🫡",
+        style: TextStyle(
+          fontSize: 18,
+          letterSpacing: 4,
+          decoration: TextDecoration.underline,
+          fontStyle: FontStyle.italic,
+          fontWeight: FontWeight.bold,
+        ),
+      ),
+    );
   }
-}
+} // by default if a child is not specified at the bottom of a container
+// it will fill the screen
