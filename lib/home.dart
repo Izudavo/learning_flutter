@@ -41,7 +41,9 @@ class Home extends StatelessWidget {
             fit: BoxFit.fitWidth,
             alignment: Alignment.bottomCenter,
             ),
-            ),
+            ), // to use expanded, click on the widget
+            //to see the yellow bulb
+            // on vscode to choose "wrap widget"
         ],
       ),
     );
