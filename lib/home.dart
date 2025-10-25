@@ -1,3 +1,4 @@
+import 'package:coffee_card/coffee_prefs.dart';
 import 'package:flutter/material.dart';
 
 // easily create a stateless widget class, just type "stl" and hit enter
@@ -13,14 +14,14 @@ class Home extends StatelessWidget {
           'Home Screen',
           style: TextStyle(color: Colors.white, fontWeight: FontWeight.bold),
         ),
-        backgroundColor: const Color.fromARGB(255, 1, 62, 166),
+        backgroundColor: Colors.brown,
         centerTitle: false,
       ),
       body: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           Container(
-            color: Colors.lightBlue[300],
+            color: Colors.grey[700],
             padding: EdgeInsets.all(20),
             child: const Text(
               'This is column 1',
@@ -33,13 +34,7 @@ class Home extends StatelessWidget {
           Container(
             color: Colors.blueGrey[300],
             padding: EdgeInsets.all(20),
-            child: const Text(
-              'This is column 2',
-              style: TextStyle(
-                color: Colors.white,
-                fontWeight: FontWeight.bold,
-              ),
-            ),
+            child: CoffeePrefs(),
           ),
         ],
       ),

@@ -16,26 +16,28 @@ class Sandbox extends StatelessWidget {
         title: const Text('Sandbox'),
         backgroundColor: Colors.grey,
       ),
-      body: Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        mainAxisAlignment: MainAxisAlignment.center,
+      body: Row(
+        //crossAxisAlignment: CrossAxisAlignment.center,
+        //mainAxisAlignment: MainAxisAlignment.spaceBetween,
         children: [
           Container(
-            width: 100,
+            height: 100,
             color: Colors.red,
             child: const Text('one'),
           ),
           Container(
-            width: 200,
-            color: Colors.green,
+            height: 200,
+            color: Colors.greenAccent,
             child: const Text('two'),
           ),
           Container(
-            width: 300,
-            color: Colors.blue,
+            height: 300,
+            color: Colors.yellowAccent,
             child: const Text('three'),
-          )
-        ]
+          ),
+        ],
+        
+        
       ),
     );
   }
