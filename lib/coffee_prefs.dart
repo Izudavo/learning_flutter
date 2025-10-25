@@ -5,10 +5,26 @@ class CoffeePrefs extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const Column(
+    return Column(
       children: [
-        Row(children: [Text('Strenght: '), Text('3'), SizedBox(width: 50)]),
-        Row(children: [Text('Sugar: '), Text('3'), SizedBox(width: 50)]),
+        Row(children: [
+         const Text('Strenght: '),
+         const  Text('3'),
+          Image.asset('assets/img/coffee_bean.png',
+          width: 25,
+          color: Colors.blueGrey[300],
+          colorBlendMode: BlendMode.multiply,
+          ),
+          SizedBox(width: 50)]),
+        Row(children: [
+        const  Text('Sugar: '),
+        const Text('3'),
+          Image.asset('assets/img/sugar_cube.png',
+          width: 25,
+          color: Colors.blueGrey[300],
+          colorBlendMode: BlendMode.multiply, //done to remove with img bg
+          ),
+          SizedBox(width: 50)]),
       ],
     );
   }
