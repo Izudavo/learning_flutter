@@ -13,10 +13,36 @@ class Home extends StatelessWidget {
           'Home Screen',
           style: TextStyle(color: Colors.white, fontWeight: FontWeight.bold),
         ),
-        backgroundColor: Colors.blueAccent,
+        backgroundColor: const Color.fromARGB(255, 1, 62, 166),
         centerTitle: false,
       ),
-      body: const Text('Home content will be here'),
+      body: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Container(
+            color: Colors.lightBlue[300],
+            padding: EdgeInsets.all(20),
+            child: const Text(
+              'This is column 1',
+              style: TextStyle(
+                color: Colors.white,
+                fontWeight: FontWeight.bold,
+              ),
+            ),
+          ),
+          Container(
+            color: Colors.blueGrey[300],
+            padding: EdgeInsets.all(20),
+            child: const Text(
+              'This is column 2',
+              style: TextStyle(
+                color: Colors.white,
+                fontWeight: FontWeight.bold,
+              ),
+            ),
+          ),
+        ],
+      ),
     );
   }
 }
