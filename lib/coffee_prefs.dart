@@ -15,16 +15,19 @@ class CoffeePrefs extends StatelessWidget {
           color: Colors.blueGrey[300],
           colorBlendMode: BlendMode.multiply,
           ),
-          SizedBox(width: 50)]),
+         const Expanded(child: SizedBox()),
+         const Text('+'),
+         ]),
         Row(children: [
         const  Text('Sugar: '),
         const Text('3'),
           Image.asset('assets/img/sugar_cube.png',
           width: 25,
           color: Colors.blueGrey[300],
-          colorBlendMode: BlendMode.multiply, //done to remove with img bg
+          colorBlendMode: BlendMode.multiply, //done to remove white img bg
           ),
-          SizedBox(width: 50)]),
+          const Expanded(child: SizedBox()),
+          const Text('+'),]),
       ],
     );
   }

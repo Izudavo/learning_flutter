@@ -36,6 +36,12 @@ class Home extends StatelessWidget {
             padding: EdgeInsets.all(20),
             child: CoffeePrefs(),
           ),
+          Expanded (
+            child: Image.asset('assets/img/coffee_bg.jpg',
+            fit: BoxFit.fitWidth,
+            alignment: Alignment.bottomCenter,
+            ),
+            ),
         ],
       ),
     );
