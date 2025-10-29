@@ -8,7 +8,6 @@ class CoffeePrefs extends StatefulWidget {
 }
 
 class _CoffeePrefsState extends State<CoffeePrefs> {
-
   // initial values
   int strength = 1;
   int sugars = 1;
@@ -16,8 +15,8 @@ class _CoffeePrefsState extends State<CoffeePrefs> {
   void increaseStrength() {
     setState(() {
       strength = strength < 5 ? strength + 1 : 1;
-    }); // setState used to trigger the function 
-  }// means if strength is less than 1 add 1 to it, if upto 5 go back to 1
+    }); // setState used to trigger the function
+  } // means if strength is less than 1 add 1 to it, if upto 5 go back to 1
 
   void increaseSugars() {
     setState(() {
@@ -31,15 +30,21 @@ class _CoffeePrefsState extends State<CoffeePrefs> {
       children: [
         Row(
           children: [
-            const Text('Strength: ',
-            style: TextStyle(fontWeight: FontWeight.bold),),
-            Text('$strength'),
-            Image.asset(
-              'assets/img/coffee_bean.png',
-              width: 25,
-              color: Colors.blueGrey[300],
-              colorBlendMode: BlendMode.multiply,
+            const Text(
+              'Strength: ',
+              style: TextStyle(fontWeight: FontWeight.bold),
             ),
+            
+            //Text('$strength'),
+
+            for (int i = 0; i < strength; i++)
+              Image.asset(
+                'assets/img/coffee_bean.png',
+                width: 25,
+                color: Colors.blueGrey[300],
+                colorBlendMode: BlendMode.multiply,
+              ),
+
             const Expanded(child: SizedBox()),
             FilledButton(
               style: FilledButton.styleFrom(
@@ -53,15 +58,24 @@ class _CoffeePrefsState extends State<CoffeePrefs> {
         ),
         Row(
           children: [
-            const Text('Sugar: ',
-            style: TextStyle(fontWeight: FontWeight.bold),),
-            Text('$sugars'),
-            Image.asset(
-              'assets/img/sugar_cube.png',
-              width: 25,
-              color: Colors.blueGrey[300],
-              colorBlendMode: BlendMode.multiply, //done to remove white img bg
+            const Text(
+              'Sugar: ',
+              style: TextStyle(fontWeight: FontWeight.bold),
             ),
+            
+            if (sugars == 0)
+              const Text('No sugars...'),
+              
+            //Text('$sugars'),
+
+            for (int i = 0; i < sugars; i++)
+              Image.asset(
+                'assets/img/sugar_cube.png',
+                width: 25,
+                color: Colors.blueGrey[300],
+                colorBlendMode: BlendMode.multiply, //done to remove white img bg
+              ),
+            
             const Expanded(child: SizedBox()),
             // TextButton(
             //   style: TextButton.styleFrom(
