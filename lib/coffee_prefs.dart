@@ -1,3 +1,5 @@
+import 'package:coffee_card/styled_body_text.dart';
+import 'package:coffee_card/styled_button.dart';
 import 'package:flutter/material.dart';
 
 class CoffeePrefs extends StatefulWidget {
@@ -30,10 +32,7 @@ class _CoffeePrefsState extends State<CoffeePrefs> {
       children: [
         Row(
           children: [
-            const Text(
-              'Strength: ',
-              style: TextStyle(fontWeight: FontWeight.bold),
-            ),
+            const StyledBodyText('Strength: ',   ),
             
             //Text('$strength'),
 
@@ -41,16 +40,12 @@ class _CoffeePrefsState extends State<CoffeePrefs> {
               Image.asset(
                 'assets/img/coffee_bean.png',
                 width: 25,
-                color: Colors.blueGrey[300],
+                color: Colors.brown[100],
                 colorBlendMode: BlendMode.multiply,
               ),
 
             const Expanded(child: SizedBox()),
-            FilledButton(
-              style: FilledButton.styleFrom(
-                backgroundColor: Colors.brown,
-                foregroundColor: Colors.white,
-              ),
+            StyledButton(
               onPressed: increaseStrength,
               child: const Text('+'),
             ),
@@ -58,13 +53,10 @@ class _CoffeePrefsState extends State<CoffeePrefs> {
         ),
         Row(
           children: [
-            const Text(
-              'Sugar: ',
-              style: TextStyle(fontWeight: FontWeight.bold),
-            ),
+            const StyledBodyText('Sugar: ',   ),
             
             if (sugars == 0)
-              const Text('No sugars...'),
+              const StyledBodyText('No sugars...'),
               
             //Text('$sugars'),
 
@@ -72,7 +64,7 @@ class _CoffeePrefsState extends State<CoffeePrefs> {
               Image.asset(
                 'assets/img/sugar_cube.png',
                 width: 25,
-                color: Colors.blueGrey[300],
+                color: Colors.brown[100],
                 colorBlendMode: BlendMode.multiply, //done to remove white img bg
               ),
             
@@ -81,11 +73,7 @@ class _CoffeePrefsState extends State<CoffeePrefs> {
             //   style: TextButton.styleFrom(
             // foregroundColor: Colors.brown
             //  ),
-            FilledButton(
-              style: FilledButton.styleFrom(
-                backgroundColor: Colors.brown,
-                foregroundColor: Colors.white,
-              ),
+            StyledButton(
               onPressed: increaseSugars,
               child: const Text('+'),
             ),
